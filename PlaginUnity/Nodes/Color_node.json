@@ -1,0 +1,37 @@
+{
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.ColorNode",        // ← Тип ноды
+    "m_ObjectId": "aeb578bee61546c490c9a21d3ffdf95a",    // ← Уникальный ID
+    "m_Group": { "m_Id": "" },
+    "m_Name": "Color",                                    // ← Отображаемое имя
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": { "serializedVersion": "2", "x": -367.2, "y": 199.99, "width": 208.0, "height": 124.0 }
+    },
+    "m_Slots": [ { "m_Id": "c50956dcc9b843f5b17a0725ecaeafd3" } ], // ← Ссылка на выходной слот
+    "synonyms": [ "rgba" ],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": { "m_SerializableColors": [] },
+    "m_Color": {                                          // ← ⭐ ЗНАЧЕНИЕ ЦВЕТА
+        "color": { "r": 0.0, "g": 0.0, "b": 0.0, "a": 0.0 },
+        "mode": 0                                         // 0 = sRGB/Default, 1 = HDR
+    }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot", // ← Тип слота (RGBA = Vector4)
+    "m_ObjectId": "c50956dcc9b843f5b17a0725ecaeafd3",        // ← ID совпадает с m_Slots выше
+    "m_Id": 0,
+    "m_DisplayName": "Out",
+    "m_SlotType": 1,                     // 0 = Input, 1 = Output
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_Value": { "x": 0.0, "y": 0.0, "z": 0.0, "w": 0.0 },
+    "m_DefaultValue": { "x": 0.0, "y": 0.0, "z": 0.0, "w": 0.0 },
+    "m_Labels": []
+}

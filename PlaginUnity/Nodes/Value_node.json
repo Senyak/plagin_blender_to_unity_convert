@@ -1,0 +1,38 @@
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1Node",        // ← Тип ноды (внутреннее имя Float)
+    "m_ObjectId": "066c6cdfb7344c63af6b86b7bf403a77",    // ← Уникальный ID ноды
+    "m_Group": { "m_Id": "" },
+    "m_Name": "Float",                                      // ← Отображаемое имя в графе
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": { "serializedVersion": "2", "x": -389.6, "y": 200.0, "width": 126.4, "height": 76.8 }
+    },
+    "m_Slots": [ 
+        { "m_Id": "295a7c07028c4e688435f368246929ef" },  // ← Вход (X)
+        { "m_Id": "d521336eb2744d709d5d64b531015eda" }   // ← Выход (Out)
+    ],
+    "synonyms": [ "Vector 1", "1", "v1", "vec1", "scalar" ],
+    "m_Precision": 0,     // 0 = Float, 1 = Half
+    "m_Value": 0.0        // ← ⭐ ТЕКУЩЕЕ ЗНАЧЕНИЕ НОДЫ
+}
+
+{
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "295a7c07028c4e688435f368246929ef",
+    "m_Id": 1,
+    "m_DisplayName": "X",
+    "m_SlotType": 0,                     // 0 = Input
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0
+}
+
+{
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "d521336eb2744d709d5d64b531015eda",
+    "m_Id": 0,
+    "m_DisplayName": "Out",
+    "m_SlotType": 1,                     // 1 = Output
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0
+}
